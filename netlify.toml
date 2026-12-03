@@ -42,3 +42,411 @@
     X-Frame-Options = "SAMEORIGIN"
     X-XSS-Protection = "1; mode=block"
     Content-Security-Policy = "frame-ancestors 'self'"
+
+# ===== 2026-12-03 AdSense対策（社長決定A）：一時的に検索から外す。戻すときはこの印から「ここまで」までを消す =====
+[[headers]]
+  for = "/blog/blog_058_shogai_kekkon_partner.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_059_career_up_shogaisha.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_059_kosodate_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_060_nigate_tsutaeru_shokuba.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_060_shogai_hinkon_seikatsu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_061_hikikomori_hataraku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_061_stress_kanri_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_063_adhd_miss_kowai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_063_rirekisho_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_064_choukaku_shogai_shushoku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_064_mensetsu_shogai_tsutaekata.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_066_jiko_koteikan_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_066_shogai_tomodachi_ienai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_067_kankaku_kabin_shokuba.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_067_shogai_kazoku_kankei.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_068_tanjiikan_kinmu_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_068_working_memory_shigoto.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_069_taichokanri_joryo.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_069_utsu_iyoku_kaifuku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_070_seikatsu_hogo_joryo.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_070_tekio_shogai_taishoku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_071_hatarakitakunai_zaakukan.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_071_shogaisha_koyo_genjitsu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_072_joryo_kodoku_kan.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_072_tokurei_kogaisha.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_073_fukushi_joryo_ippan_chigai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_073_shogai_IT_shigoto.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_074_shokuba_kankyo_erabi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_075_joryo_iko_shienshisetsu_erabi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_075_shogai_career_up.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_076_hattatsu_IT_shigoto.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_076_shogai_ninshin_shussan_shuro.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_077_shogai_teinen_rojin.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_077_shokugyo_rehab.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_078_jiko_rikai_tsuyomi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_079_shogai_hikkoshi_sumika.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_079_tenshoku_shogaisha_koyo_hajimete.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_080_kazoku_susume_shienshisetsu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_080_shokuba_harassment_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_081_futsuu_hatarakitai_katto.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_081_shogai_jiritu_seikatsu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_082_kankaku_kabin_shokuba_taisaku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_082_shogai_okane_kakei.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_083_houren_soudan_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_083_shogai_kazoku_kankei.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_084_shinrai_shienjin_sagashi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_085_nayami_kotoba_dekinai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_086_fuan_shogai_joryo.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_086_shogai_nayami_setsumei.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_087_mensetsu_nani_miru_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_087_shogai_nenkin_rourei_kumiawase.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_088_adhd_shinsoku_henkan.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_088_jiritsu_kunren_toha.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_089_hikikomori_shogai_ikou.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_089_mental_fucho_shokuba_taicho.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_090_shogai_ninshin_mensetsu_taisaku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_090_shushoku_hajime_1nen.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_091_doryo_tsutaekata_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_091_shogaisha_koyo_kigyou_erabi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_092_shogai_ari_yume_shigoto.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_092_shogai_nenkin_joryo_kankei.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_093_shogai_koumuin_shushoku.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_093_stress_hatsan_jibun_mamoru.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_094_shogai_katsuiku_shokushu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_094_shogai_seishin_kagaku_nyuuin.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_095_kukuhaku_kikan_tsutaekata.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_095_shogai_tokki_jiko_bunseki.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_096_kanjou_control_hattatsu.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_096_shogai_shuro_first_step.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_097_shien_shuryo_ato_tsuzukeru.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_097_shogai_shuro_senyou_team.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_098_hattatsu_jikan_kanri.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_098_shogai_mentalhealth_jiko_care.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_099_futsuu_gensou_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/blog_099_shogai_hataraku_koto_imi.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/shindan-plus.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/shindan_v2.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/learning_system/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/ai-mensetsu-mvp/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+# ===== 2026-12-03 AdSense対策 ここまで =====

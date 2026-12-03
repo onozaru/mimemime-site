@@ -2,13 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mimemime.com/</loc><lastmod>2026-06-08</lastmod><priority>1.0</priority></url>
   <url><loc>https://mimemime.com/blog/index.html</loc><lastmod>2026-06-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://mimemime.com/learning_system/</loc><lastmod>2026-01-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/learning_system/course1.html</loc><lastmod>2026-01-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mimemime.com/learning_system/course2.html</loc><lastmod>2026-01-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mimemime.com/learning_system/course3.html</loc><lastmod>2026-01-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mimemime.com/learning_system/course4.html</loc><lastmod>2026-01-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mimemime.com/learning_system/contact.html</loc><lastmod>2026-01-15</lastmod><priority>0.9</priority></url>
-  <url><loc>https://mimemime.com/learning_system/about.html</loc><lastmod>2026-01-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://mimemime.com/connect.html</loc><lastmod>2026-06-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://mimemime.com/shindan.html</loc><lastmod>2026-06-11</lastmod><priority>0.9</priority></url>
   <url>
@@ -314,22 +307,18 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_058_shogai_kekkon_partner.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_059_kosodate_shogai.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_060_shogai_hinkon_seikatsu.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_061_stress_kanri_shogai.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -339,12 +328,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_063_rirekisho_shogai.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_064_mensetsu_shogai_tsutaekata.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -354,62 +341,50 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_066_jiko_koteikan_shogai.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_067_kankaku_kabin_shokuba.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_068_working_memory_shigoto.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_069_utsu_iyoku_kaifuku.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_070_tekio_shogai_taishoku.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_071_shogaisha_koyo_genjitsu.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_072_joryo_kodoku_kan.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_073_shogai_IT_shigoto.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_075_shogai_career_up.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_076_shogai_ninshin_shussan_shuro.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_077_shogai_teinen_rojin.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -419,27 +394,22 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_079_shogai_hikkoshi_sumika.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_080_shokuba_harassment_shogai.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_081_shogai_jiritu_seikatsu.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_082_shogai_okane_kakei.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_083_shogai_kazoku_kankei.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -454,72 +424,58 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_086_shogai_nayami_setsumei.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_087_shogai_nenkin_rourei_kumiawase.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_088_adhd_shinsoku_henkan.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_089_hikikomori_shogai_ikou.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_090_shogai_ninshin_mensetsu_taisaku.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_091_shogaisha_koyo_kigyou_erabi.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_092_shogai_ari_yume_shigoto.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_093_shogai_koumuin_shushoku.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_094_shogai_seishin_kagaku_nyuuin.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_095_shogai_tokki_jiko_bunseki.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_096_shogai_shuro_first_step.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_097_shogai_shuro_senyou_team.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_098_shogai_mentalhealth_jiko_care.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_099_shogai_hataraku_koto_imi.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -609,47 +565,8 @@
   <url><loc>https://mimemime.com/blog/blog_056_asd_zatsudan_tsurai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_057_zaitaku_shogai_kyuujin.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_058_jiko_pr_shogaisha.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_059_career_up_shogaisha.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_060_nigate_tsutaeru_shokuba.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_061_hikikomori_hataraku.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_062_asd_shindan_ato.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_063_adhd_miss_kowai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_064_choukaku_shogai_shushoku.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_065_shikaku_shogai_shushoku.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_066_shogai_tomodachi_ienai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_067_shogai_kazoku_kankei.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_068_tanjiikan_kinmu_shogai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_069_taichokanri_joryo.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_070_seikatsu_hogo_joryo.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_071_hatarakitakunai_zaakukan.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_072_tokurei_kogaisha.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_073_fukushi_joryo_ippan_chigai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_074_shokuba_kankyo_erabi.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_075_joryo_iko_shienshisetsu_erabi.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_076_hattatsu_IT_shigoto.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_077_shokugyo_rehab.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_078_jiko_rikai_tsuyomi.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_079_tenshoku_shogaisha_koyo_hajimete.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_080_kazoku_susume_shienshisetsu.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_081_futsuu_hatarakitai_katto.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_082_kankaku_kabin_shokuba_taisaku.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_083_houren_soudan_shogai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_084_shinrai_shienjin_sagashi.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_085_nayami_kotoba_dekinai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_086_fuan_shogai_joryo.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_087_mensetsu_nani_miru_shogai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_088_jiritsu_kunren_toha.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_089_mental_fucho_shokuba_taicho.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_090_shushoku_hajime_1nen.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_091_doryo_tsutaekata_shogai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_092_shogai_nenkin_joryo_kankei.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_093_stress_hatsan_jibun_mamoru.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_094_shogai_katsuiku_shokushu.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_095_kukuhaku_kikan_tsutaekata.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_096_kanjou_control_hattatsu.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_097_shien_shuryo_ato_tsuzukeru.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_098_hattatsu_jikan_kanri.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_099_futsuu_gensou_shogai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_100_mimemime_message_sokatsu.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_113_kagaku_busshitsu_kabin_shokuba.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_116_od_asa_tsurai_gokai.html</loc><lastmod>2026-08-08</lastmod><priority>0.8</priority></url>
