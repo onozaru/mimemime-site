@@ -45,26 +45,6 @@
 
 # ===== 2026-12-03 AdSense対策（社長決定A）：一時的に検索から外す。戻すときはこの印から「ここまで」までを消す =====
 [[headers]]
-  for = "/blog/blog_060_shogai_hinkon_seikatsu.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_061_hikikomori_hataraku.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_061_stress_kanri_shogai.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_063_adhd_miss_kowai.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_063_rirekisho_shogai.html"
   [headers.values]
     X-Robots-Tag = "noindex"
