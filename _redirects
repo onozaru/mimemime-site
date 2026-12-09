@@ -160,8 +160,8 @@
 /blog/jiko-koteikan-shogai.html  /blog/blog_066_jiko_koteikan_shogai.html       301
 /blog/shogai-tomodachi-ienai       /blog/blog_066_shogai_tomodachi_ienai.html       301
 /blog/shogai-tomodachi-ienai.html  /blog/blog_066_shogai_tomodachi_ienai.html       301
-/blog/kankaku-kabin-shokuba       /blog/blog_067_kankaku_kabin_shokuba.html       301
-/blog/kankaku-kabin-shokuba.html  /blog/blog_067_kankaku_kabin_shokuba.html       301
+/blog/kankaku-kabin-shokuba       /blog/blog_146_kankaku_kabin_shigoto.html       301
+/blog/kankaku-kabin-shokuba.html  /blog/blog_146_kankaku_kabin_shigoto.html       301
 /blog/shogai-kazoku-kankei       /blog/blog_067_shogai_kazoku_kankei.html       301
 /blog/shogai-kazoku-kankei.html  /blog/blog_067_shogai_kazoku_kankei.html       301
 /blog/tanjiikan-kinmu-shogai       /blog/blog_068_tanjiikan_kinmu_shogai.html       301
@@ -422,8 +422,8 @@
 /blog/muzumuzu-ashi-shigoto-kaigi.html  /blog/blog_162_muzumuzu_ashi_shigoto_kaigi.html       301
 /blog/bpd-shigoto       /blog/blog_163_bpd_shigoto.html       301
 /blog/bpd-shigoto.html  /blog/blog_163_bpd_shigoto.html       301
-/blog/shogai-kazoku-kankei-2       /blog/blog_083_shogai_kazoku_kankei.html       301
-/blog/shogai-kazoku-kankei-2.html  /blog/blog_083_shogai_kazoku_kankei.html       301
+/blog/shogai-kazoku-kankei-2       /blog/blog_067_shogai_kazoku_kankei.html       301
+/blog/shogai-kazoku-kankei-2.html  /blog/blog_067_shogai_kazoku_kankei.html       301
 
 # 2026-11-27 社長決定：.htmlなしURL（Netlifyが同じ中身を返していた重複）を .html へ301。新しい記事は auto_deploy.py が1行足す。
 /blog/blog_001_shogaisha_koyo_hazukashii  /blog/blog_001_shogaisha_koyo_hazukashii.html  301!
@@ -506,7 +506,7 @@
 /blog/blog_065_taichou_kanri_shogai  /blog/blog_065_taichou_kanri_shogai.html  301!
 /blog/blog_066_jiko_koteikan_shogai  /blog/blog_066_jiko_koteikan_shogai.html  301!
 /blog/blog_066_shogai_tomodachi_ienai  /blog/blog_066_shogai_tomodachi_ienai.html  301!
-/blog/blog_067_kankaku_kabin_shokuba  /blog/blog_067_kankaku_kabin_shokuba.html  301!
+/blog/blog_067_kankaku_kabin_shokuba  /blog/blog_146_kankaku_kabin_shigoto.html  301!
 /blog/blog_067_shogai_kazoku_kankei  /blog/blog_067_shogai_kazoku_kankei.html  301!
 /blog/blog_068_tanjiikan_kinmu_shogai  /blog/blog_068_tanjiikan_kinmu_shogai.html  301!
 /blog/blog_068_working_memory_shigoto  /blog/blog_068_working_memory_shigoto.html  301!
@@ -539,7 +539,7 @@
 /blog/blog_082_kankaku_kabin_shokuba_taisaku  /blog/blog_082_kankaku_kabin_shokuba_taisaku.html  301!
 /blog/blog_082_shogai_okane_kakei  /blog/blog_082_shogai_okane_kakei.html  301!
 /blog/blog_083_houren_soudan_shogai  /blog/blog_083_houren_soudan_shogai.html  301!
-/blog/blog_083_shogai_kazoku_kankei  /blog/blog_083_shogai_kazoku_kankei.html  301!
+/blog/blog_083_shogai_kazoku_kankei  /blog/blog_067_shogai_kazoku_kankei.html  301!
 /blog/blog_084_mimemime_support_naiyo  /blog/blog_084_mimemime_support_naiyo.html  301!
 /blog/blog_084_shinrai_shienjin_sagashi  /blog/blog_084_shinrai_shienjin_sagashi.html  301!
 /blog/blog_085_nayami_kotoba_dekinai  /blog/blog_085_nayami_kotoba_dekinai.html  301!
@@ -730,3 +730,7 @@
 /blog/blog_255_fukushoku_sugu_yasunda  /blog/blog_255_fukushoku_sugu_yasunda.html  301!
 /blog/blog_254_kyushoku_adhd_shindan_fukushoku  /blog/blog_254_kyushoku_adhd_shindan_fukushoku.html  301!
 /blog/blog_253_kyushoku_fukushoku_nagare  /blog/blog_253_kyushoku_fukushoku_nagare.html  301!
+
+# 2026-12-09 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。ファイルは残す。戻すときはこの節と上の書き換え（_backups/seiri_20261209/）を戻す
+/blog/blog_067_kankaku_kabin_shokuba.html  /blog/blog_146_kankaku_kabin_shigoto.html  301!
+/blog/blog_083_shogai_kazoku_kankei.html  /blog/blog_067_shogai_kazoku_kankei.html  301!
