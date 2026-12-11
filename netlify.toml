@@ -200,11 +200,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_082_kankaku_kabin_shokuba_taisaku.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_082_shogai_okane_kakei.html"
   [headers.values]
     X-Robots-Tag = "noindex"
@@ -395,3 +390,10 @@
     X-Robots-Tag = "noindex"
 
 # ===== 2026-12-03 AdSense対策 ここまで =====
+
+# ===== 2026-12-10〜 ブログ整理③noindex（台帳 admin/blog_seiri_daicho.md）。AdSense対策の解除とは別に扱う。戻すときはこの印から「ここまで」までを消し、sitemapに戻す =====
+[[headers]]
+  for = "/blog/blog_011_shogai_nenkin_kiso.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+# ===== ブログ整理③noindex ここまで =====

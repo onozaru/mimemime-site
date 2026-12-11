@@ -72,11 +72,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_011_shogai_nenkin_kiso.html</loc><lastmod>2026-08-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mimemime.com/blog/blog_012_kyushoku_fukushoku_junbi.html</loc><lastmod>2026-08-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -723,4 +718,8 @@
   <url><loc>https://mimemime.com/blog/blog_063_rirekisho_shogai.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_064_choukaku_shogai_shushoku.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_067_shogai_kazoku_kankei.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_082_kankaku_kabin_shokuba_taisaku.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_256_kyushoku_sugoshikata.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_257_kyushoku_shurou_iko_shorui.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_258_soukyoku_fukushoku.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
