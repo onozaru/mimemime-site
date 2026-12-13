@@ -18,8 +18,8 @@
 /blog/adhd-chikoku-wasure.html  /blog/blog_005_adhd_chikoku_wasure.html       301
 /blog/adhd-multitask       /blog/blog_006_adhd_multitask.html       301
 /blog/adhd-multitask.html  /blog/blog_006_adhd_multitask.html       301
-/blog/asd-kuuki-yomenai       /blog/blog_007_asd_kuuki_yomenai.html       301
-/blog/asd-kuuki-yomenai.html  /blog/blog_007_asd_kuuki_yomenai.html       301
+/blog/asd-kuuki-yomenai       /blog/blog_014_asd_anmoku_rule.html       301
+/blog/asd-kuuki-yomenai.html  /blog/blog_014_asd_anmoku_rule.html       301
 /blog/nantonaku-shigoto-shindoi       /blog/blog_008_nantonaku_shigoto_shindoi.html       301
 /blog/nantonaku-shigoto-shindoi.html  /blog/blog_008_nantonaku_shigoto_shindoi.html       301
 /blog/joshi-hitokoto-hikkakaru       /blog/blog_009_joshi_hitokoto_hikkakaru.html       301
@@ -435,7 +435,7 @@
 /blog/blog_004_adhd_shigoto_tsudukanai  /blog/blog_004_adhd_shigoto_tsudukanai.html  301!
 /blog/blog_005_adhd_chikoku_wasure  /blog/blog_005_adhd_chikoku_wasure.html  301!
 /blog/blog_006_adhd_multitask  /blog/blog_006_adhd_multitask.html  301!
-/blog/blog_007_asd_kuuki_yomenai  /blog/blog_007_asd_kuuki_yomenai.html  301!
+/blog/blog_007_asd_kuuki_yomenai  /blog/blog_014_asd_anmoku_rule.html  301!
 /blog/blog_008_nantonaku_shigoto_shindoi  /blog/blog_008_nantonaku_shigoto_shindoi.html  301!
 /blog/blog_009_joshi_hitokoto_hikkakaru  /blog/blog_009_joshi_hitokoto_hikkakaru.html  301!
 /blog/blog_010_zaitaku_kodoku  /blog/blog_010_zaitaku_kodoku.html  301!
@@ -743,3 +743,6 @@
 /blog/blog_258_soukyoku_fukushoku  /blog/blog_258_soukyoku_fukushoku.html  301!
 /blog/blog_257_kyushoku_shurou_iko_shorui  /blog/blog_257_kyushoku_shurou_iko_shorui.html  301!
 /blog/blog_256_kyushoku_sugoshikata  /blog/blog_256_kyushoku_sugoshikata.html  301!
+
+# 2026-12-12 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261212/）を戻す
+/blog/blog_007_asd_kuuki_yomenai.html  /blog/blog_014_asd_anmoku_rule.html  301!
