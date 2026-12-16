@@ -4,8 +4,8 @@
 /blog/shogaisha-koyo-hazukashii.html  /blog/blog_001_shogaisha_koyo_hazukashii.html       301
 /blog/hatarakitai-no-ka-wakaranai       /blog/blog_002_hatarakitai_no_ka_wakaranai.html       301
 /blog/hatarakitai-no-ka-wakaranai.html  /blog/blog_002_hatarakitai_no_ka_wakaranai.html       301
-/blog/joryo-iko-shien-toha       /blog/blog_002_joryo_iko_shien_toha.html       301
-/blog/joryo-iko-shien-toha.html  /blog/blog_002_joryo_iko_shien_toha.html       301
+/blog/joryo-iko-shien-toha       /blog/blog_018_jororiiko_nani.html       301
+/blog/joryo-iko-shien-toha.html  /blog/blog_018_jororiiko_nani.html       301
 /blog/open-close-dochlaku       /blog/blog_003_open_close_dochlaku.html       301
 /blog/open-close-dochlaku.html  /blog/blog_003_open_close_dochlaku.html       301
 /blog/utsu-shigoto-tsudzukanai       /blog/blog_003_utsu_shigoto_tsudzukanai.html       301
@@ -246,12 +246,12 @@
 /blog/adhd-shinsoku-henkan.html  /blog/blog_088_adhd_shinsoku_henkan.html       301
 /blog/jiritsu-kunren-toha       /blog/blog_088_jiritsu_kunren_toha.html       301
 /blog/jiritsu-kunren-toha.html  /blog/blog_088_jiritsu_kunren_toha.html       301
-/blog/hikikomori-shogai-ikou       /blog/blog_089_hikikomori_shogai_ikou.html       301
-/blog/hikikomori-shogai-ikou.html  /blog/blog_089_hikikomori_shogai_ikou.html       301
+/blog/hikikomori-shogai-ikou       /blog/blog_061_hikikomori_hataraku.html       301
+/blog/hikikomori-shogai-ikou.html  /blog/blog_061_hikikomori_hataraku.html       301
 /blog/mental-fucho-shokuba-taicho       /blog/blog_089_mental_fucho_shokuba_taicho.html       301
 /blog/mental-fucho-shokuba-taicho.html  /blog/blog_089_mental_fucho_shokuba_taicho.html       301
-/blog/shogai-ninshin-mensetsu-taisaku       /blog/blog_090_shogai_ninshin_mensetsu_taisaku.html       301
-/blog/shogai-ninshin-mensetsu-taisaku.html  /blog/blog_090_shogai_ninshin_mensetsu_taisaku.html       301
+/blog/shogai-ninshin-mensetsu-taisaku       /blog/blog_087_mensetsu_nani_miru_shogai.html       301
+/blog/shogai-ninshin-mensetsu-taisaku.html  /blog/blog_087_mensetsu_nani_miru_shogai.html       301
 /blog/shushoku-hajime-1nen       /blog/blog_090_shushoku_hajime_1nen.html       301
 /blog/shushoku-hajime-1nen.html  /blog/blog_090_shushoku_hajime_1nen.html       301
 /blog/doryo-tsutaekata-shogai       /blog/blog_091_doryo_tsutaekata_shogai.html       301
@@ -276,12 +276,12 @@
 /blog/shogai-tokki-jiko-bunseki.html  /blog/blog_095_shogai_tokki_jiko_bunseki.html       301
 /blog/kanjou-control-hattatsu       /blog/blog_096_kanjou_control_hattatsu.html       301
 /blog/kanjou-control-hattatsu.html  /blog/blog_096_kanjou_control_hattatsu.html       301
-/blog/shogai-shuro-first-step       /blog/blog_096_shogai_shuro_first_step.html       301
-/blog/shogai-shuro-first-step.html  /blog/blog_096_shogai_shuro_first_step.html       301
+/blog/shogai-shuro-first-step       /blog/blog_018_jororiiko_nani.html       301
+/blog/shogai-shuro-first-step.html  /blog/blog_018_jororiiko_nani.html       301
 /blog/shien-shuryo-ato-tsuzukeru       /blog/blog_097_shien_shuryo_ato_tsuzukeru.html       301
 /blog/shien-shuryo-ato-tsuzukeru.html  /blog/blog_097_shien_shuryo_ato_tsuzukeru.html       301
-/blog/shogai-shuro-senyou-team       /blog/blog_097_shogai_shuro_senyou_team.html       301
-/blog/shogai-shuro-senyou-team.html  /blog/blog_097_shogai_shuro_senyou_team.html       301
+/blog/shogai-shuro-senyou-team       /blog/blog_030_shienjin_tsukiaikata.html       301
+/blog/shogai-shuro-senyou-team.html  /blog/blog_030_shienjin_tsukiaikata.html       301
 /blog/hattatsu-jikan-kanri       /blog/blog_098_hattatsu_jikan_kanri.html       301
 /blog/hattatsu-jikan-kanri.html  /blog/blog_098_hattatsu_jikan_kanri.html       301
 /blog/shogai-mentalhealth-jiko-care       /blog/blog_098_shogai_mentalhealth_jiko_care.html       301
@@ -428,7 +428,7 @@
 # 2026-11-27 社長決定：.htmlなしURL（Netlifyが同じ中身を返していた重複）を .html へ301。新しい記事は auto_deploy.py が1行足す。
 /blog/blog_001_shogaisha_koyo_hazukashii  /blog/blog_001_shogaisha_koyo_hazukashii.html  301!
 /blog/blog_002_hatarakitai_no_ka_wakaranai  /blog/blog_002_hatarakitai_no_ka_wakaranai.html  301!
-/blog/blog_002_joryo_iko_shien_toha  /blog/blog_002_joryo_iko_shien_toha.html  301!
+/blog/blog_002_joryo_iko_shien_toha  /blog/blog_018_jororiiko_nani.html  301!
 /blog/blog_003_open_close_dochlaku  /blog/blog_003_open_close_dochlaku.html  301!
 /blog/blog_003_utsu_shigoto_tsudzukanai  /blog/blog_003_utsu_shigoto_tsudzukanai.html  301!
 /blog/blog_004_adhd_shigoto_toha  /blog/blog_004_adhd_shigoto_toha.html  301!
@@ -550,9 +550,9 @@
 /blog/blog_087_shogai_nenkin_rourei_kumiawase  /blog/blog_087_shogai_nenkin_rourei_kumiawase.html  301!
 /blog/blog_088_adhd_shinsoku_henkan  /blog/blog_088_adhd_shinsoku_henkan.html  301!
 /blog/blog_088_jiritsu_kunren_toha  /blog/blog_088_jiritsu_kunren_toha.html  301!
-/blog/blog_089_hikikomori_shogai_ikou  /blog/blog_089_hikikomori_shogai_ikou.html  301!
+/blog/blog_089_hikikomori_shogai_ikou  /blog/blog_061_hikikomori_hataraku.html  301!
 /blog/blog_089_mental_fucho_shokuba_taicho  /blog/blog_089_mental_fucho_shokuba_taicho.html  301!
-/blog/blog_090_shogai_ninshin_mensetsu_taisaku  /blog/blog_090_shogai_ninshin_mensetsu_taisaku.html  301!
+/blog/blog_090_shogai_ninshin_mensetsu_taisaku  /blog/blog_087_mensetsu_nani_miru_shogai.html  301!
 /blog/blog_090_shushoku_hajime_1nen  /blog/blog_090_shushoku_hajime_1nen.html  301!
 /blog/blog_091_doryo_tsutaekata_shogai  /blog/blog_091_doryo_tsutaekata_shogai.html  301!
 /blog/blog_091_shogaisha_koyo_kigyou_erabi  /blog/blog_091_shogaisha_koyo_kigyou_erabi.html  301!
@@ -565,9 +565,9 @@
 /blog/blog_095_kukuhaku_kikan_tsutaekata  /blog/blog_095_kukuhaku_kikan_tsutaekata.html  301!
 /blog/blog_095_shogai_tokki_jiko_bunseki  /blog/blog_095_shogai_tokki_jiko_bunseki.html  301!
 /blog/blog_096_kanjou_control_hattatsu  /blog/blog_096_kanjou_control_hattatsu.html  301!
-/blog/blog_096_shogai_shuro_first_step  /blog/blog_096_shogai_shuro_first_step.html  301!
+/blog/blog_096_shogai_shuro_first_step  /blog/blog_018_jororiiko_nani.html  301!
 /blog/blog_097_shien_shuryo_ato_tsuzukeru  /blog/blog_097_shien_shuryo_ato_tsuzukeru.html  301!
-/blog/blog_097_shogai_shuro_senyou_team  /blog/blog_097_shogai_shuro_senyou_team.html  301!
+/blog/blog_097_shogai_shuro_senyou_team  /blog/blog_030_shienjin_tsukiaikata.html  301!
 /blog/blog_098_hattatsu_jikan_kanri  /blog/blog_098_hattatsu_jikan_kanri.html  301!
 /blog/blog_098_shogai_mentalhealth_jiko_care  /blog/blog_098_shogai_mentalhealth_jiko_care.html  301!
 /blog/blog_099_futsuu_gensou_shogai  /blog/blog_099_futsuu_gensou_shogai.html  301!
@@ -746,3 +746,14 @@
 
 # 2026-12-12 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261212/）を戻す
 /blog/blog_007_asd_kuuki_yomenai.html  /blog/blog_014_asd_anmoku_rule.html  301!
+
+# 2026-12-13 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261213/）を戻す
+/blog/blog_002_joryo_iko_shien_toha.html  /blog/blog_018_jororiiko_nani.html  301!
+/blog/blog_096_shogai_shuro_first_step.html  /blog/blog_018_jororiiko_nani.html  301!
+/blog/blog_097_shogai_shuro_senyou_team.html  /blog/blog_030_shienjin_tsukiaikata.html  301!
+
+# 2026-12-15 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261215/）を戻す
+/blog/blog_090_shogai_ninshin_mensetsu_taisaku.html  /blog/blog_087_mensetsu_nani_miru_shogai.html  301!
+
+# 2026-12-16 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261216/）を戻す
+/blog/blog_089_hikikomori_shogai_ikou.html  /blog/blog_061_hikikomori_hataraku.html  301!
