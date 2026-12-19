@@ -260,11 +260,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_089_mental_fucho_shokuba_taicho.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_090_shogai_ninshin_mensetsu_taisaku.html"
   [headers.values]
     X-Robots-Tag = "noindex"
@@ -291,11 +286,6 @@
 
 [[headers]]
   for = "/blog/blog_092_shogai_nenkin_joryo_kankei.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_093_shogai_koumuin_shushoku.html"
   [headers.values]
     X-Robots-Tag = "noindex"
 
@@ -410,6 +400,15 @@
     X-Robots-Tag = "noindex"
 [[headers]]
   for = "/blog/blog_117_seishin_shogai_shuro_jissen.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+# 2026-12-19：#076 は本番で小文字のURLへ移されるため、小文字側にも付ける
+[[headers]]
+  for = "/blog/blog_076_hattatsu_it_shigoto"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+[[headers]]
+  for = "/blog/blog_076_hattatsu_it_shigoto.html"
   [headers.values]
     X-Robots-Tag = "noindex"
 # ===== ブログ整理③noindex ここまで =====

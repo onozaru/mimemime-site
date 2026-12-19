@@ -112,8 +112,8 @@
 /blog/panic-tsukkin-taio.html  /blog/blog_052_panic_tsukkin_taio.html       301
 /blog/chiteki-shogai-shushoku       /blog/blog_053_chiteki_shogai_shushoku.html       301
 /blog/chiteki-shogai-shushoku.html  /blog/blog_053_chiteki_shogai_shushoku.html       301
-/blog/tenkan-shushoku       /blog/blog_054_tenkan_shushoku.html       301
-/blog/tenkan-shushoku.html  /blog/blog_054_tenkan_shushoku.html       301
+/blog/tenkan-shushoku       /blog/blog_106_tenkan_hossa_fuan.html       301
+/blog/tenkan-shushoku.html  /blog/blog_106_tenkan_hossa_fuan.html       301
 /blog/shogaisha-kyohi-sento       /blog/blog_055_shogaisha_kyohi_sento.html       301
 /blog/shogaisha-kyohi-sento.html  /blog/blog_055_shogaisha_kyohi_sento.html       301
 /blog/asd-zatsudan-tsurai       /blog/blog_056_asd_zatsudan_tsurai.html       301
@@ -168,8 +168,8 @@
 /blog/tanjiikan-kinmu-shogai.html  /blog/blog_068_tanjiikan_kinmu_shogai.html       301
 /blog/working-memory-shigoto       /blog/blog_004_adhd_shigoto_toha.html       301
 /blog/working-memory-shigoto.html  /blog/blog_004_adhd_shigoto_toha.html       301
-/blog/taichokanri-joryo       /blog/blog_069_taichokanri_joryo.html       301
-/blog/taichokanri-joryo.html  /blog/blog_069_taichokanri_joryo.html       301
+/blog/taichokanri-joryo       /blog/blog_065_taichou_kanri_shogai.html       301
+/blog/taichokanri-joryo.html  /blog/blog_065_taichou_kanri_shogai.html       301
 /blog/utsu-iyoku-kaifuku       /blog/blog_069_utsu_iyoku_kaifuku.html       301
 /blog/utsu-iyoku-kaifuku.html  /blog/blog_069_utsu_iyoku_kaifuku.html       301
 /blog/seikatsu-hogo-joryo       /blog/blog_070_seikatsu_hogo_joryo.html       301
@@ -186,8 +186,8 @@
 /blog/tokurei-kogaisha.html  /blog/blog_072_tokurei_kogaisha.html       301
 /blog/fukushi-joryo-ippan-chigai       /blog/blog_073_fukushi_joryo_ippan_chigai.html       301
 /blog/fukushi-joryo-ippan-chigai.html  /blog/blog_073_fukushi_joryo_ippan_chigai.html       301
-/blog/shogai-IT-shigoto       /blog/blog_073_shogai_IT_shigoto.html       301
-/blog/shogai-IT-shigoto.html  /blog/blog_073_shogai_IT_shigoto.html       301
+/blog/shogai-IT-shigoto       /blog/blog_057_zaitaku_shogai_kyuujin.html       301
+/blog/shogai-IT-shigoto.html  /blog/blog_057_zaitaku_shogai_kyuujin.html       301
 /blog/seishin-kagaku-yakubutsu-ryoho       /blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html       301
 /blog/seishin-kagaku-yakubutsu-ryoho.html  /blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html       301
 /blog/shokuba-kankyo-erabi       /blog/blog_074_shokuba_kankyo_erabi.html       301
@@ -298,8 +298,8 @@
 /blog/koujikinou-shogai-shigoto.html  /blog/blog_101_koujikinou_shogai_shigoto.html       301
 /blog/kitsuon-denwa-kyofu       /blog/blog_102_kitsuon_denwa_kyofu.html       301
 /blog/kitsuon-denwa-kyofu.html  /blog/blog_102_kitsuon_denwa_kyofu.html       301
-/blog/gakushu-shogai-shorui-kakushitekita       /blog/blog_103_gakushu_shogai_shorui_kakushitekita.html       301
-/blog/gakushu-shogai-shorui-kakushitekita.html  /blog/blog_103_gakushu_shogai_shorui_kakushitekita.html       301
+/blog/gakushu-shogai-shorui-kakushitekita       /blog/blog_159_dyslexia_yomikaki_shigoto.html       301
+/blog/gakushu-shogai-shorui-kakushitekita.html  /blog/blog_159_dyslexia_yomikaki_shigoto.html       301
 /blog/ocd-kakunin-tomaranai       /blog/blog_104_ocd_kakunin_tomaranai.html       301
 /blog/ocd-kakunin-tomaranai.html  /blog/blog_104_ocd_kakunin_tomaranai.html       301
 /blog/togoshitcho-kaiji-kowai       /blog/blog_105_togoshitcho_kaiji_kowai.html       301
@@ -482,7 +482,7 @@
 /blog/blog_051_sokyoku_shigoto_rhythm  /blog/blog_051_sokyoku_shigoto_rhythm.html  301!
 /blog/blog_052_panic_tsukkin_taio  /blog/blog_052_panic_tsukkin_taio.html  301!
 /blog/blog_053_chiteki_shogai_shushoku  /blog/blog_053_chiteki_shogai_shushoku.html  301!
-/blog/blog_054_tenkan_shushoku  /blog/blog_054_tenkan_shushoku.html  301!
+/blog/blog_054_tenkan_shushoku  /blog/blog_106_tenkan_hossa_fuan.html  301!
 /blog/blog_055_shogaisha_kyohi_sento  /blog/blog_055_shogaisha_kyohi_sento.html  301!
 /blog/blog_056_asd_zatsudan_tsurai  /blog/blog_056_asd_zatsudan_tsurai.html  301!
 /blog/blog_056_choujikan_rodo_shogai  /blog/blog_056_choujikan_rodo_shogai.html  301!
@@ -510,7 +510,7 @@
 /blog/blog_067_shogai_kazoku_kankei  /blog/blog_067_shogai_kazoku_kankei.html  301!
 /blog/blog_068_tanjiikan_kinmu_shogai  /blog/blog_068_tanjiikan_kinmu_shogai.html  301!
 /blog/blog_068_working_memory_shigoto  /blog/blog_004_adhd_shigoto_toha.html  301!
-/blog/blog_069_taichokanri_joryo  /blog/blog_069_taichokanri_joryo.html  301!
+/blog/blog_069_taichokanri_joryo  /blog/blog_065_taichou_kanri_shogai.html  301!
 /blog/blog_069_utsu_iyoku_kaifuku  /blog/blog_069_utsu_iyoku_kaifuku.html  301!
 /blog/blog_070_seikatsu_hogo_joryo  /blog/blog_070_seikatsu_hogo_joryo.html  301!
 /blog/blog_070_tekio_shogai_taishoku  /blog/blog_070_tekio_shogai_taishoku.html  301!
@@ -519,7 +519,7 @@
 /blog/blog_072_joryo_kodoku_kan  /blog/blog_072_joryo_kodoku_kan.html  301!
 /blog/blog_072_tokurei_kogaisha  /blog/blog_072_tokurei_kogaisha.html  301!
 /blog/blog_073_fukushi_joryo_ippan_chigai  /blog/blog_073_fukushi_joryo_ippan_chigai.html  301!
-/blog/blog_073_shogai_IT_shigoto  /blog/blog_073_shogai_IT_shigoto.html  301!
+/blog/blog_073_shogai_IT_shigoto  /blog/blog_057_zaitaku_shogai_kyuujin.html  301!
 /blog/blog_074_seishin_kagaku_yakubutsu_ryoho  /blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html  301!
 /blog/blog_074_shokuba_kankyo_erabi  /blog/blog_074_shokuba_kankyo_erabi.html  301!
 /blog/blog_075_joryo_iko_shienshisetsu_erabi  /blog/blog_075_joryo_iko_shienshisetsu_erabi.html  301!
@@ -576,7 +576,7 @@
 /blog/blog_100_shogai_mirai_kibou  /blog/blog_100_shogai_mirai_kibou.html  301!
 /blog/blog_101_koujikinou_shogai_shigoto  /blog/blog_101_koujikinou_shogai_shigoto.html  301!
 /blog/blog_102_kitsuon_denwa_kyofu  /blog/blog_102_kitsuon_denwa_kyofu.html  301!
-/blog/blog_103_gakushu_shogai_shorui_kakushitekita  /blog/blog_103_gakushu_shogai_shorui_kakushitekita.html  301!
+/blog/blog_103_gakushu_shogai_shorui_kakushitekita  /blog/blog_159_dyslexia_yomikaki_shigoto.html  301!
 /blog/blog_104_ocd_kakunin_tomaranai  /blog/blog_104_ocd_kakunin_tomaranai.html  301!
 /blog/blog_105_togoshitcho_kaiji_kowai  /blog/blog_105_togoshitcho_kaiji_kowai.html  301!
 /blog/blog_106_tenkan_hossa_fuan  /blog/blog_106_tenkan_hossa_fuan.html  301!
@@ -757,3 +757,11 @@
 
 # 2026-12-16 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261216/）を戻す
 /blog/blog_089_hikikomori_shogai_ikou.html  /blog/blog_061_hikikomori_hataraku.html  301!
+
+# 2026-12-19 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261219/）を戻す
+/blog/blog_103_gakushu_shogai_shorui_kakushitekita.html  /blog/blog_159_dyslexia_yomikaki_shigoto.html  301!
+/blog/blog_054_tenkan_shushoku.html  /blog/blog_106_tenkan_hossa_fuan.html  301!
+/blog/blog_073_shogai_IT_shigoto.html  /blog/blog_057_zaitaku_shogai_kyuujin.html  301!
+/blog/blog_073_shogai_it_shigoto.html  /blog/blog_057_zaitaku_shogai_kyuujin.html  301!
+/blog/blog_073_shogai_it_shigoto  /blog/blog_057_zaitaku_shogai_kyuujin.html  301!
+/blog/blog_069_taichokanri_joryo.html  /blog/blog_065_taichou_kanri_shogai.html  301!
