@@ -185,11 +185,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_080_shokuba_harassment_shogai.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_081_futsuu_hatarakitai_katto.html"
   [headers.values]
     X-Robots-Tag = "noindex"
@@ -211,11 +206,6 @@
 
 [[headers]]
   for = "/blog/blog_083_shogai_kazoku_kankei.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_084_shinrai_shienjin_sagashi.html"
   [headers.values]
     X-Robots-Tag = "noindex"
 
@@ -266,11 +256,6 @@
 
 [[headers]]
   for = "/blog/blog_090_shushoku_hajime_1nen.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/blog/blog_091_doryo_tsutaekata_shogai.html"
   [headers.values]
     X-Robots-Tag = "noindex"
 
