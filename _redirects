@@ -258,8 +258,8 @@
 /blog/doryo-tsutaekata-shogai.html  /blog/blog_091_doryo_tsutaekata_shogai.html       301
 /blog/shogaisha-koyo-kigyou-erabi       /blog/blog_091_shogaisha_koyo_kigyou_erabi.html       301
 /blog/shogaisha-koyo-kigyou-erabi.html  /blog/blog_091_shogaisha_koyo_kigyou_erabi.html       301
-/blog/shogai-ari-yume-shigoto       /blog/blog_092_shogai_ari_yume_shigoto.html       301
-/blog/shogai-ari-yume-shigoto.html  /blog/blog_092_shogai_ari_yume_shigoto.html       301
+/blog/shogai-ari-yume-shigoto       /blog/blog_062_shukatsu_jiku_kimeru.html       301
+/blog/shogai-ari-yume-shigoto.html  /blog/blog_062_shukatsu_jiku_kimeru.html       301
 /blog/shogai-nenkin-joryo-kankei       /blog/blog_028_shogai_nenkin_hatarakinagara.html       301
 /blog/shogai-nenkin-joryo-kankei.html  /blog/blog_028_shogai_nenkin_hatarakinagara.html       301
 /blog/shogai-koumuin-shushoku       /blog/blog_093_shogai_koumuin_shushoku.html       301
@@ -288,8 +288,8 @@
 /blog/shogai-mentalhealth-jiko-care.html  /blog/blog_061_stress_kanri_shogai.html       301
 /blog/futsuu-gensou-shogai       /blog/blog_035_futsu_dewanakereba_kurushisa.html       301
 /blog/futsuu-gensou-shogai.html  /blog/blog_035_futsu_dewanakereba_kurushisa.html       301
-/blog/shogai-hataraku-koto-imi       /blog/blog_099_shogai_hataraku_koto_imi.html       301
-/blog/shogai-hataraku-koto-imi.html  /blog/blog_099_shogai_hataraku_koto_imi.html       301
+/blog/shogai-hataraku-koto-imi       /blog/blog_045_hataraku_imi_toikaesu.html       301
+/blog/shogai-hataraku-koto-imi.html  /blog/blog_045_hataraku_imi_toikaesu.html       301
 /blog/mimemime-message-sokatsu       /blog/blog_100_mimemime_message_sokatsu.html       301
 /blog/mimemime-message-sokatsu.html  /blog/blog_100_mimemime_message_sokatsu.html       301
 /blog/shogai-mirai-kibou       /blog/blog_100_shogai_mirai_kibou.html       301
@@ -556,7 +556,7 @@
 /blog/blog_090_shushoku_hajime_1nen  /blog/blog_090_shushoku_hajime_1nen.html  301!
 /blog/blog_091_doryo_tsutaekata_shogai  /blog/blog_091_doryo_tsutaekata_shogai.html  301!
 /blog/blog_091_shogaisha_koyo_kigyou_erabi  /blog/blog_091_shogaisha_koyo_kigyou_erabi.html  301!
-/blog/blog_092_shogai_ari_yume_shigoto  /blog/blog_092_shogai_ari_yume_shigoto.html  301!
+/blog/blog_092_shogai_ari_yume_shigoto  /blog/blog_062_shukatsu_jiku_kimeru.html  301!
 /blog/blog_092_shogai_nenkin_joryo_kankei  /blog/blog_028_shogai_nenkin_hatarakinagara.html  301!
 /blog/blog_093_shogai_koumuin_shushoku  /blog/blog_093_shogai_koumuin_shushoku.html  301!
 /blog/blog_093_stress_hatsan_jibun_mamoru  /blog/blog_093_stress_hatsan_jibun_mamoru.html  301!
@@ -571,7 +571,7 @@
 /blog/blog_098_hattatsu_jikan_kanri  /blog/blog_098_hattatsu_jikan_kanri.html  301!
 /blog/blog_098_shogai_mentalhealth_jiko_care  /blog/blog_061_stress_kanri_shogai.html  301!
 /blog/blog_099_futsuu_gensou_shogai  /blog/blog_035_futsu_dewanakereba_kurushisa.html  301!
-/blog/blog_099_shogai_hataraku_koto_imi  /blog/blog_099_shogai_hataraku_koto_imi.html  301!
+/blog/blog_099_shogai_hataraku_koto_imi  /blog/blog_045_hataraku_imi_toikaesu.html  301!
 /blog/blog_100_mimemime_message_sokatsu  /blog/blog_100_mimemime_message_sokatsu.html  301!
 /blog/blog_100_shogai_mirai_kibou  /blog/blog_100_shogai_mirai_kibou.html  301!
 /blog/blog_101_koujikinou_shogai_shigoto  /blog/blog_101_koujikinou_shogai_shigoto.html  301!
@@ -776,3 +776,7 @@
 # 2026-12-21 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261221/）を戻す
 /blog/blog_012_kyushoku_fukushoku_junbi.html  /blog/blog_013_utsu_hataraku_timing.html  301!
 /blog/blog_023_utsu_kaifukuki_shigoto.html  /blog/blog_013_utsu_hataraku_timing.html  301!
+
+# 2026-12-22 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261222/）を戻す
+/blog/blog_092_shogai_ari_yume_shigoto.html  /blog/blog_062_shukatsu_jiku_kimeru.html  301!
+/blog/blog_099_shogai_hataraku_koto_imi.html  /blog/blog_045_hataraku_imi_toikaesu.html  301!

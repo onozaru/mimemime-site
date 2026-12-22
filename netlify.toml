@@ -55,11 +55,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_066_shogai_tomodachi_ienai.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_067_kankaku_kabin_shokuba.html"
   [headers.values]
     X-Robots-Tag = "noindex"
