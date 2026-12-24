@@ -106,8 +106,8 @@
 /blog/shogai-shushoku-susume.html  /blog/blog_049_shogai_shushoku_susume.html       301
 /blog/hataraku-koto-jibun-rashiku       /blog/blog_050_hataraku_koto_jibun_rashiku.html       301
 /blog/hataraku-koto-jibun-rashiku.html  /blog/blog_050_hataraku_koto_jibun_rashiku.html       301
-/blog/sokyoku-shigoto-rhythm       /blog/blog_051_sokyoku_shigoto_rhythm.html       301
-/blog/sokyoku-shigoto-rhythm.html  /blog/blog_051_sokyoku_shigoto_rhythm.html       301
+/blog/sokyoku-shigoto-rhythm       /blog/blog_122_bipolar_soukyoku_koukai.html       301
+/blog/sokyoku-shigoto-rhythm.html  /blog/blog_122_bipolar_soukyoku_koukai.html       301
 /blog/panic-tsukkin-taio       /blog/blog_052_panic_tsukkin_taio.html       301
 /blog/panic-tsukkin-taio.html  /blog/blog_052_panic_tsukkin_taio.html       301
 /blog/chiteki-shogai-shushoku       /blog/blog_053_chiteki_shogai_shushoku.html       301
@@ -479,7 +479,7 @@
 /blog/blog_048_seishinkai_hajimete  /blog/blog_048_seishinkai_hajimete.html  301!
 /blog/blog_049_shogai_shushoku_susume  /blog/blog_049_shogai_shushoku_susume.html  301!
 /blog/blog_050_hataraku_koto_jibun_rashiku  /blog/blog_050_hataraku_koto_jibun_rashiku.html  301!
-/blog/blog_051_sokyoku_shigoto_rhythm  /blog/blog_051_sokyoku_shigoto_rhythm.html  301!
+/blog/blog_051_sokyoku_shigoto_rhythm  /blog/blog_122_bipolar_soukyoku_koukai.html  301!
 /blog/blog_052_panic_tsukkin_taio  /blog/blog_052_panic_tsukkin_taio.html  301!
 /blog/blog_053_chiteki_shogai_shushoku  /blog/blog_053_chiteki_shogai_shushoku.html  301!
 /blog/blog_054_tenkan_shushoku  /blog/blog_106_tenkan_hossa_fuan.html  301!
@@ -780,3 +780,6 @@
 # 2026-12-22 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261222/）を戻す
 /blog/blog_092_shogai_ari_yume_shigoto.html  /blog/blog_062_shukatsu_jiku_kimeru.html  301!
 /blog/blog_099_shogai_hataraku_koto_imi.html  /blog/blog_045_hataraku_imi_toikaesu.html  301!
+
+# 2026-12-24 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261224/）を戻す
+/blog/blog_051_sokyoku_shigoto_rhythm.html  /blog/blog_122_bipolar_soukyoku_koukai.html  301!
