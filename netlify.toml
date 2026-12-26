@@ -150,11 +150,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_077_shogai_teinen_rojin.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_077_shokugyo_rehab.html"
   [headers.values]
     X-Robots-Tag = "noindex"

@@ -27,7 +27,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_003_utsu_shigoto_tsudzukanai.html</loc><lastmod>2026-08-08</lastmod>
+    <loc>https://mimemime.com/blog/blog_003_utsu_shigoto_tsudzukanai.html</loc><lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -62,7 +62,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_013_utsu_hataraku_timing.html</loc><lastmod>2026-12-24</lastmod>
+    <loc>https://mimemime.com/blog/blog_013_utsu_hataraku_timing.html</loc><lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -142,7 +142,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_030_shienjin_tsukiaikata.html</loc><lastmod>2026-08-08</lastmod>
+    <loc>https://mimemime.com/blog/blog_030_shienjin_tsukiaikata.html</loc><lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -182,7 +182,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mimemime.com/blog/blog_038_tenshoku_kurikaeshi.html</loc><lastmod>2026-08-08</lastmod>
+    <loc>https://mimemime.com/blog/blog_038_tenshoku_kurikaeshi.html</loc><lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -510,13 +510,13 @@
   <url><loc>https://mimemime.com/blog/blog_251_fukushoku_tameshi_owaranai.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mimemime.com/blog/blog_252_fukushoku_muri_suruna.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mimemime.com/blog/blog_058_shogai_kekkon_partner.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_059_career_up_shogaisha.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_059_career_up_shogaisha.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_059_kosodate_shogai.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_060_nigate_tsutaeru_shokuba.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_253_kyushoku_fukushoku_nagare.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mimemime.com/blog/blog_254_kyushoku_adhd_shindan_fukushoku.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mimemime.com/blog/blog_255_fukushoku_sugu_yasunda.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mimemime.com/blog/blog_060_shogai_hinkon_seikatsu.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mimemime.com/blog/blog_060_shogai_hinkon_seikatsu.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_061_hikikomori_hataraku.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_061_stress_kanri_shogai.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://mimemime.com/blog/blog_063_adhd_miss_kowai.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
@@ -554,6 +554,11 @@
   </url>
   <url>
     <loc>https://mimemime.com/blog/blog_066_shogai_tomodachi_ienai.html</loc><lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mimemime.com/blog/blog_077_shogai_teinen_rojin.html</loc><lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
