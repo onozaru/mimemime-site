@@ -102,8 +102,8 @@
 /blog/gray-zone-shindan-nashi.html  /blog/blog_047_gray_zone_shindan_nashi.html       301
 /blog/seishinkai-hajimete       /blog/blog_048_seishinkai_hajimete.html       301
 /blog/seishinkai-hajimete.html  /blog/blog_048_seishinkai_hajimete.html       301
-/blog/shogai-shushoku-susume       /blog/blog_049_shogai_shushoku_susume.html       301
-/blog/shogai-shushoku-susume.html  /blog/blog_049_shogai_shushoku_susume.html       301
+/blog/shogai-shushoku-susume       /blog/blog_043_hataraku_mae_totoneru.html       301
+/blog/shogai-shushoku-susume.html  /blog/blog_043_hataraku_mae_totoneru.html       301
 /blog/hataraku-koto-jibun-rashiku       /blog/blog_050_hataraku_koto_jibun_rashiku.html       301
 /blog/hataraku-koto-jibun-rashiku.html  /blog/blog_050_hataraku_koto_jibun_rashiku.html       301
 /blog/sokyoku-shigoto-rhythm       /blog/blog_122_bipolar_soukyoku_koukai.html       301
@@ -176,8 +176,8 @@
 /blog/seikatsu-hogo-joryo.html  /blog/blog_070_seikatsu_hogo_joryo.html       301
 /blog/tekio-shogai-taishoku       /blog/blog_070_tekio_shogai_taishoku.html       301
 /blog/tekio-shogai-taishoku.html  /blog/blog_070_tekio_shogai_taishoku.html       301
-/blog/hatarakitakunai-zaakukan       /blog/blog_071_hatarakitakunai_zaakukan.html       301
-/blog/hatarakitakunai-zaakukan.html  /blog/blog_071_hatarakitakunai_zaakukan.html       301
+/blog/hatarakitakunai-zaakukan       /blog/blog_045_hataraku_imi_toikaesu.html       301
+/blog/hatarakitakunai-zaakukan.html  /blog/blog_045_hataraku_imi_toikaesu.html       301
 /blog/shogaisha-koyo-genjitsu       /blog/blog_071_shogaisha_koyo_genjitsu.html       301
 /blog/shogaisha-koyo-genjitsu.html  /blog/blog_071_shogaisha_koyo_genjitsu.html       301
 /blog/joryo-kodoku-kan       /blog/blog_072_joryo_kodoku_kan.html       301
@@ -477,7 +477,7 @@
 /blog/blog_046_joryo_keizoku_AB  /blog/blog_046_joryo_keizoku_AB.html  301!
 /blog/blog_047_gray_zone_shindan_nashi  /blog/blog_047_gray_zone_shindan_nashi.html  301!
 /blog/blog_048_seishinkai_hajimete  /blog/blog_048_seishinkai_hajimete.html  301!
-/blog/blog_049_shogai_shushoku_susume  /blog/blog_049_shogai_shushoku_susume.html  301!
+/blog/blog_049_shogai_shushoku_susume  /blog/blog_043_hataraku_mae_totoneru.html  301!
 /blog/blog_050_hataraku_koto_jibun_rashiku  /blog/blog_050_hataraku_koto_jibun_rashiku.html  301!
 /blog/blog_051_sokyoku_shigoto_rhythm  /blog/blog_122_bipolar_soukyoku_koukai.html  301!
 /blog/blog_052_panic_tsukkin_taio  /blog/blog_052_panic_tsukkin_taio.html  301!
@@ -514,7 +514,7 @@
 /blog/blog_069_utsu_iyoku_kaifuku  /blog/blog_013_utsu_hataraku_timing.html  301!
 /blog/blog_070_seikatsu_hogo_joryo  /blog/blog_070_seikatsu_hogo_joryo.html  301!
 /blog/blog_070_tekio_shogai_taishoku  /blog/blog_070_tekio_shogai_taishoku.html  301!
-/blog/blog_071_hatarakitakunai_zaakukan  /blog/blog_071_hatarakitakunai_zaakukan.html  301!
+/blog/blog_071_hatarakitakunai_zaakukan  /blog/blog_045_hataraku_imi_toikaesu.html  301!
 /blog/blog_071_shogaisha_koyo_genjitsu  /blog/blog_071_shogaisha_koyo_genjitsu.html  301!
 /blog/blog_072_joryo_kodoku_kan  /blog/blog_072_joryo_kodoku_kan.html  301!
 /blog/blog_072_tokurei_kogaisha  /blog/blog_072_tokurei_kogaisha.html  301!
@@ -790,3 +790,7 @@
 
 # 2026-12-26 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261226/）を戻す
 /blog/blog_069_utsu_iyoku_kaifuku.html  /blog/blog_013_utsu_hataraku_timing.html  301!
+
+# 2026-12-27 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261227/）を戻す
+/blog/blog_049_shogai_shushoku_susume.html  /blog/blog_043_hataraku_mae_totoneru.html  301!
+/blog/blog_071_hatarakitakunai_zaakukan.html  /blog/blog_045_hataraku_imi_toikaesu.html  301!

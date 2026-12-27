@@ -386,4 +386,8 @@
   for = "/blog/blog_076_hattatsu_it_shigoto.html"
   [headers.values]
     X-Robots-Tag = "noindex"
+[[headers]]
+  for = "/blog/blog_057_ningen_kankei_shogai.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
 # ===== ブログ整理③noindex ここまで =====
