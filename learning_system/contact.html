@@ -99,7 +99,7 @@ footer{background:#111;color:#888;text-align:center;padding:24px;font-size:.85re
     </div>
     <!-- ★修正: action属性追加、data-netlify=true、全フィールドにname属性 -->
     <!-- 2026-08-08 追加: ハニーポットでスパム対策 -->
-    <form name="contact" method="POST" action="/contact-thanks.html" data-netlify="true" data-netlify-honeypot="bot-field">
+    <form name="contact" method="POST" action="/contact-thanks.html" data-netlify="true" data-netlify-honeypot="bot-field" data-netlify-recaptcha="true">
       <input type="hidden" name="form-name" value="contact">
       <p style="position:absolute;left:-9999px;" aria-hidden="true"><label>入力しないでください<input name="bot-field"></label></p>
       <div class="form-group">
@@ -142,7 +142,8 @@ footer{background:#111;color:#888;text-align:center;padding:24px;font-size:.85re
         </div>
       </div>
       <!-- ★修正: type="submit"に変更。onclick削除 -->
-      <button type="submit" class="submit-btn">相談を申し込む（無料）</button>
+      <div data-netlify-recaptcha="true" style="margin:14px 0;"></div>
+<button type="submit" class="submit-btn">相談を申し込む（無料）</button>
       <p class="privacy-note">送信することで<a href="privacy.html">プライバシーポリシー</a>に同意したことになります</p>
     </form>
   </div>

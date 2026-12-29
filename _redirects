@@ -2,8 +2,8 @@
 # 2026-08-20 GSC調査で発見された404(旧URL構造の残骸)を解消するため自動生成。全212記事分を網羅。
 /blog/shogaisha-koyo-hazukashii       /blog/blog_001_shogaisha_koyo_hazukashii.html       301
 /blog/shogaisha-koyo-hazukashii.html  /blog/blog_001_shogaisha_koyo_hazukashii.html       301
-/blog/hatarakitai-no-ka-wakaranai       /blog/blog_002_hatarakitai_no_ka_wakaranai.html       301
-/blog/hatarakitai-no-ka-wakaranai.html  /blog/blog_002_hatarakitai_no_ka_wakaranai.html       301
+/blog/hatarakitai-no-ka-wakaranai       /blog/blog_045_hataraku_imi_toikaesu.html       301
+/blog/hatarakitai-no-ka-wakaranai.html  /blog/blog_045_hataraku_imi_toikaesu.html       301
 /blog/joryo-iko-shien-toha       /blog/blog_018_jororiiko_nani.html       301
 /blog/joryo-iko-shien-toha.html  /blog/blog_018_jororiiko_nani.html       301
 /blog/open-close-dochlaku       /blog/blog_003_open_close_dochlaku.html       301
@@ -184,8 +184,8 @@
 /blog/joryo-kodoku-kan.html  /blog/blog_072_joryo_kodoku_kan.html       301
 /blog/tokurei-kogaisha       /blog/blog_072_tokurei_kogaisha.html       301
 /blog/tokurei-kogaisha.html  /blog/blog_072_tokurei_kogaisha.html       301
-/blog/fukushi-joryo-ippan-chigai       /blog/blog_073_fukushi_joryo_ippan_chigai.html       301
-/blog/fukushi-joryo-ippan-chigai.html  /blog/blog_073_fukushi_joryo_ippan_chigai.html       301
+/blog/fukushi-joryo-ippan-chigai       /blog/blog_046_joryo_keizoku_AB.html       301
+/blog/fukushi-joryo-ippan-chigai.html  /blog/blog_046_joryo_keizoku_AB.html       301
 /blog/shogai-IT-shigoto       /blog/blog_057_zaitaku_shogai_kyuujin.html       301
 /blog/shogai-IT-shigoto.html  /blog/blog_057_zaitaku_shogai_kyuujin.html       301
 /blog/seishin-kagaku-yakubutsu-ryoho       /blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html       301
@@ -427,7 +427,7 @@
 
 # 2026-11-27 社長決定：.htmlなしURL（Netlifyが同じ中身を返していた重複）を .html へ301。新しい記事は auto_deploy.py が1行足す。
 /blog/blog_001_shogaisha_koyo_hazukashii  /blog/blog_001_shogaisha_koyo_hazukashii.html  301!
-/blog/blog_002_hatarakitai_no_ka_wakaranai  /blog/blog_002_hatarakitai_no_ka_wakaranai.html  301!
+/blog/blog_002_hatarakitai_no_ka_wakaranai  /blog/blog_045_hataraku_imi_toikaesu.html  301!
 /blog/blog_002_joryo_iko_shien_toha  /blog/blog_018_jororiiko_nani.html  301!
 /blog/blog_003_open_close_dochlaku  /blog/blog_003_open_close_dochlaku.html  301!
 /blog/blog_003_utsu_shigoto_tsudzukanai  /blog/blog_003_utsu_shigoto_tsudzukanai.html  301!
@@ -518,7 +518,7 @@
 /blog/blog_071_shogaisha_koyo_genjitsu  /blog/blog_071_shogaisha_koyo_genjitsu.html  301!
 /blog/blog_072_joryo_kodoku_kan  /blog/blog_072_joryo_kodoku_kan.html  301!
 /blog/blog_072_tokurei_kogaisha  /blog/blog_072_tokurei_kogaisha.html  301!
-/blog/blog_073_fukushi_joryo_ippan_chigai  /blog/blog_073_fukushi_joryo_ippan_chigai.html  301!
+/blog/blog_073_fukushi_joryo_ippan_chigai  /blog/blog_046_joryo_keizoku_AB.html  301!
 /blog/blog_073_shogai_IT_shigoto  /blog/blog_057_zaitaku_shogai_kyuujin.html  301!
 /blog/blog_074_seishin_kagaku_yakubutsu_ryoho  /blog/blog_074_seishin_kagaku_yakubutsu_ryoho.html  301!
 /blog/blog_074_shokuba_kankyo_erabi  /blog/blog_074_shokuba_kankyo_erabi.html  301!
@@ -794,3 +794,7 @@
 # 2026-12-27 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261227/）を戻す
 /blog/blog_049_shogai_shushoku_susume.html  /blog/blog_043_hataraku_mae_totoneru.html  301!
 /blog/blog_071_hatarakitakunai_zaakukan.html  /blog/blog_045_hataraku_imi_toikaesu.html  301!
+
+# 2026-12-28 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20261228/）を戻す
+/blog/blog_002_hatarakitai_no_ka_wakaranai.html  /blog/blog_045_hataraku_imi_toikaesu.html  301!
+/blog/blog_073_fukushi_joryo_ippan_chigai.html  /blog/blog_046_joryo_keizoku_AB.html  301!

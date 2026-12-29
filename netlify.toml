@@ -100,11 +100,6 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/blog/blog_072_joryo_kodoku_kan.html"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/blog/blog_072_tokurei_kogaisha.html"
   [headers.values]
     X-Robots-Tag = "noindex"

@@ -50,7 +50,7 @@ footer{padding:24px 20px 10px;text-align:center;font-size:.75rem;color:var(--ink
 <h1>お問い合わせ</h1>
 <p>記事の内容、相談サービス、取材や掲載についてなど、どんなことでもお寄せください。いただいた内容は、運営者のおのざるが読みます。<strong>1日以内を目安に</strong>お返事します（お返事が必要な場合は、メールアドレスをご記入ください）。</p>
 <div class="card">
-<form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/contact-thanks.html">
+<form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" data-netlify-recaptcha="true" action="/contact-thanks.html">
 <input type="hidden" name="form-name" value="contact">
 <p style="position:absolute;left:-9999px;" aria-hidden="true"><label>入力しないでください<input name="bot-field"></label></p>
 <label for="c-kind">お問い合わせの種類</label>
@@ -68,6 +68,7 @@ footer{padding:24px 20px 10px;text-align:center;font-size:.75rem;color:var(--ink
 <label for="c-msg">内容</label>
 <textarea id="c-msg" name="message" rows="7" required></textarea>
 <p class="small" style="margin-top:10px;">送信いただいた内容は<a href="/privacy-policy.html">プライバシーポリシー</a>に沿って扱います。</p>
+<div data-netlify-recaptcha="true" style="margin:14px 0;"></div>
 <button type="submit">送信する</button>
 </form>
 </div>
