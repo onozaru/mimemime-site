@@ -44,8 +44,8 @@
 /blog/jororiiko-nani.html  /blog/blog_018_jororiiko_nani.html       301
 /blog/goriteki-hairyo-tanomikata       /blog/blog_019_goriteki_hairyo_tanomikata.html       301
 /blog/goriteki-hairyo-tanomikata.html  /blog/blog_019_goriteki_hairyo_tanomikata.html       301
-/blog/shintai-shogai-shigoto-sagashi       /blog/blog_020_shintai_shogai_shigoto_sagashi.html       301
-/blog/shintai-shogai-shigoto-sagashi.html  /blog/blog_020_shintai_shogai_shigoto_sagashi.html       301
+/blog/shintai-shogai-shigoto-sagashi       /blog/blog_031_hellowork_shogai_tsukaikata.html       301
+/blog/shintai-shogai-shigoto-sagashi.html  /blog/blog_031_hellowork_shogai_tsukaikata.html       301
 /blog/asd-kodawari-tsuyosa       /blog/blog_021_asd_kodawari_tsuyosa.html       301
 /blog/asd-kodawari-tsuyosa.html  /blog/blog_021_asd_kodawari_tsuyosa.html       301
 /blog/utsu-sainen-fuan       /blog/blog_022_utsu_sainen_fuan.html       301
@@ -70,8 +70,8 @@
 /blog/hellowork-shogai-tsukaikata.html  /blog/blog_031_hellowork_shogai_tsukaikata.html       301
 /blog/seishin-shogai-shokuba-tsutsuseru       /blog/blog_032_seishin_shogai_shokuba_tsutsuseru.html       301
 /blog/seishin-shogai-shokuba-tsutsuseru.html  /blog/blog_032_seishin_shogai_shokuba_tsutsuseru.html       301
-/blog/hsp-shigoto-muki-muki       /blog/blog_033_hsp_shigoto_muki_muki.html       301
-/blog/hsp-shigoto-muki-muki.html  /blog/blog_033_hsp_shigoto_muki_muki.html       301
+/blog/hsp-shigoto-muki-muki       /blog/blog_146_kankaku_kabin_shigoto.html       301
+/blog/hsp-shigoto-muki-muki.html  /blog/blog_146_kankaku_kabin_shigoto.html       301
 /blog/shogaisha-koyo-kyuyo       /blog/blog_034_shogaisha_koyo_kyuyo.html       301
 /blog/shogaisha-koyo-kyuyo.html  /blog/blog_034_shogaisha_koyo_kyuyo.html       301
 /blog/futsu-dewanakereba-kurushisa       /blog/blog_055_shogaisha_kyohi_sento.html       301
@@ -448,7 +448,7 @@
 /blog/blog_017_konomama_yokunoka_aseri  /blog/blog_017_konomama_yokunoka_aseri.html  301!
 /blog/blog_018_jororiiko_nani  /blog/blog_018_jororiiko_nani.html  301!
 /blog/blog_019_goriteki_hairyo_tanomikata  /blog/blog_019_goriteki_hairyo_tanomikata.html  301!
-/blog/blog_020_shintai_shogai_shigoto_sagashi  /blog/blog_020_shintai_shogai_shigoto_sagashi.html  301!
+/blog/blog_020_shintai_shogai_shigoto_sagashi  /blog/blog_031_hellowork_shogai_tsukaikata.html  301!
 /blog/blog_021_asd_kodawari_tsuyosa  /blog/blog_021_asd_kodawari_tsuyosa.html  301!
 /blog/blog_022_utsu_sainen_fuan  /blog/blog_022_utsu_sainen_fuan.html  301!
 /blog/blog_023_utsu_kaifukuki_shigoto  /blog/blog_013_utsu_hataraku_timing.html  301!
@@ -461,7 +461,7 @@
 /blog/blog_030_shienjin_tsukiaikata  /blog/blog_030_shienjin_tsukiaikata.html  301!
 /blog/blog_031_hellowork_shogai_tsukaikata  /blog/blog_031_hellowork_shogai_tsukaikata.html  301!
 /blog/blog_032_seishin_shogai_shokuba_tsutsuseru  /blog/blog_032_seishin_shogai_shokuba_tsutsuseru.html  301!
-/blog/blog_033_hsp_shigoto_muki_muki  /blog/blog_033_hsp_shigoto_muki_muki.html  301!
+/blog/blog_033_hsp_shigoto_muki_muki  /blog/blog_146_kankaku_kabin_shigoto.html  301!
 /blog/blog_034_shogaisha_koyo_kyuyo  /blog/blog_034_shogaisha_koyo_kyuyo.html  301!
 /blog/blog_035_futsu_dewanakereba_kurushisa  /blog/blog_055_shogaisha_kyohi_sento.html  301!
 /blog/blog_036_business_manner_hattatsu  /blog/blog_036_business_manner_hattatsu.html  301!
@@ -812,3 +812,7 @@
 /blog/blog_035_futsu_dewanakereba_kurushisa.html  /blog/blog_055_shogaisha_kyohi_sento.html  301!
 /blog/blog_098_hattatsu_jikan_kanri.html  /blog/blog_006_adhd_multitask.html  301!
 /blog/blog_086_shogai_nayami_setsumei.html  /blog/blog_060_nigate_tsutaeru_shokuba.html  301!
+
+# 2027-01-01 ブログ整理（統合）台帳: admin/blog_seiri_daicho.md。戻すときはこの節と上の書き換え（_backups/seiri_20270101/）を戻す
+/blog/blog_033_hsp_shigoto_muki_muki.html  /blog/blog_146_kankaku_kabin_shigoto.html  301!
+/blog/blog_020_shintai_shogai_shigoto_sagashi.html  /blog/blog_031_hellowork_shogai_tsukaikata.html  301!
